@@ -59,6 +59,7 @@ Most AI image editor demos showcase cherry-picked outputs after 5–10 retries. 
 
 All 108 raw side-by-side outputs—including the 1 provider-blocked run—are published at [pixmint.ai/likeness-test](https://pixmint.ai/likeness-test). The same models can be compared side by side in one workspace at [Pixmint](https://pixmint.ai):
 
+- **Nano Banana 3 Online (Up to 8K + Native Transparent PNG):** https://pixmint.ai/nano-banana-3
 - **3-Model Side-by-Side Image Editor:** https://pixmint.ai/image-to-image
 - **Flat-Lay to On-Model Fashion Studio (4:5 Shopify / 4:3 Etsy):** https://pixmint.ai/fashion
 - **In-Image Text Translation (18 Languages):** https://pixmint.ai/translate-text-in-image
