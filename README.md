@@ -28,6 +28,10 @@ A pass required a dlib face distance below 0.50. A smaller distance indicates a 
 - [The prompt file](prompts/face-lock-prompts.md) separates the three original instructions from additional writing examples.
 - [Open Image to Image](https://pixmint.ai/image-to-image) to try an edit with your own image. The current model selection and examples can change. This experiment covers the three model versions in the table.
 
+## Other tools listed in the original guide
+
+The original [Pixmint](https://pixmint.ai) guide also linked to [Nano Banana 3](https://pixmint.ai/nano-banana-3), [fashion photography](https://pixmint.ai/fashion), [image text translation](https://pixmint.ai/translate-text-in-image) and [video keyframes](https://pixmint.ai/ai-video-keyframes). These tools were outside the 108 requests. The model in the second row of the table was Nano Banana 2.
+
 ## License
 
 MIT
