@@ -1,7 +1,7 @@
 tier,edit_category,edits_per_model,total_edits,gpt_image_notes,nano_banana_2_notes,seedream_notes,recommended_default
-Tier A (Clean Chest-Up),Background Swap,6,18,6/6 strict pass; faithful framing,6/6 strict pass; natural lighting match,6/6 strict pass; fast clean cutout,GPT Image 2.6
-Tier A (Clean Chest-Up),Outfit Swap,6,18,6/6 strict pass; preserves collar & pose,6/6 strict pass; realistic fabric drape,6/6 strict pass; crisp colors,GPT Image 2.6 / Nano Banana 2
-Tier A (Clean Chest-Up),Hairstyle Edit,6,18,6/6 strict pass; 0.21-0.23 avg distance,6/6 strict pass; crisp hair strands,6/6 strict pass; slight smoothing on fringe,GPT Image 2.5 / 2.6
-Tier B (Hard Photos),Background Swap,6,18,Best at keeping hats/glasses untouched,Strong 35mm realism; lock accessories in prompt,Fast draft; watch small distant faces (<30px),GPT Image 2.6
-Tier B (Hard Photos),Outfit Swap,6,18,Minimal pose drift on side profiles,Natural skin texture; occasional posture shift,Good composition; verify fine garment seams,GPT Image 2.6
-Tier B (Hard Photos),Hairstyle Edit,6,18,Highest identity stability under clutter,Natural strands; lock framing explicitly,Fast iteration; avoid stacking edits,Nano Banana 2 / GPT Image 2.6
+Tier A (Clean Chest-Up),Background Swap,6,18,"GPT Image 2.5 6/6 images returned, 6/6 strict passes","Nano Banana 2 6/6 images returned, 6/6 strict passes","Seedream 5.0 Flash 6/6 images returned, 6/6 strict passes",
+Tier A (Clean Chest-Up),Outfit Swap,6,18,"GPT Image 2.5 6/6 images returned, 6/6 strict passes","Nano Banana 2 6/6 images returned, 6/6 strict passes","Seedream 5.0 Flash 6/6 images returned, 6/6 strict passes",
+Tier A (Clean Chest-Up),Hairstyle Edit,6,18,"GPT Image 2.5 6/6 images returned, 6/6 strict passes","Nano Banana 2 6/6 images returned, 6/6 strict passes","Seedream 5.0 Flash 6/6 images returned, 6/6 strict passes",
+Tier B (Hard Photos),Background Swap,6,18,"GPT Image 2.5 6/6 images returned, 3/4 strict passes","Nano Banana 2 6/6 images returned, 4/4 strict passes","Seedream 5.0 Flash 6/6 images returned, 3/4 strict passes",
+Tier B (Hard Photos),Outfit Swap,6,18,"GPT Image 2.5 6/6 images returned, 4/4 strict passes","Nano Banana 2 6/6 images returned, 4/4 strict passes, cap removed in a visually reviewed portrait","Seedream 5.0 Flash 5/6 images returned, 3/3 strict passes, one Pixmint classifier block",
+Tier B (Hard Photos),Hairstyle Edit,6,18,"GPT Image 2.5 6/6 images returned, 4/4 strict passes","Nano Banana 2 6/6 images returned, 4/4 strict passes","Seedream 5.0 Flash 6/6 images returned, 4/4 strict passes",
